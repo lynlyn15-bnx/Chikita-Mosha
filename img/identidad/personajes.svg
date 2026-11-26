@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 420" role="img" aria-labelledby="titulo descripcion">
+  <title id="titulo">Chica chibi y gatito de Chikita Mosha</title>
+  <desc id="descripcion">Una chica chibi sonriente de cabello castaño largo y moño rosa junto a un gatito blanco con un moño rosa.</desc>
+  <defs>
+    <linearGradient id="cabello" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#986875"/>
+      <stop offset=".48" stop-color="#714c62"/>
+      <stop offset="1" stop-color="#51394f"/>
+    </linearGradient>
+    <linearGradient id="piel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff0df"/>
+      <stop offset="1" stop-color="#f8cbbd"/>
+    </linearGradient>
+    <linearGradient id="vestido" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f8b5d0"/>
+      <stop offset="1" stop-color="#df83b1"/>
+    </linearGradient>
+    <radialGradient id="iris" cx=".35" cy=".28" r=".75">
+      <stop offset="0" stop-color="#9d79bd"/>
+      <stop offset=".52" stop-color="#695184"/>
+      <stop offset="1" stop-color="#49384f"/>
+    </radialGradient>
+    <linearGradient id="orejas" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff"/>
+      <stop offset="1" stop-color="#efe7f1"/>
+    </linearGradient>
+    <filter id="sombra" x="-.2" y="-.2" width="1.4" height="1.5">
+      <feDropShadow dx="0" dy="8" stdDeviation="7" flood-color="#755477" flood-opacity=".14"/>
+    </filter>
+  </defs>
+
+  <ellipse cx="273" cy="382" rx="184" ry="20" fill="#e9ddeb"/>
+
+  <g filter="url(#sombra)" stroke="#65485d" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Cabello largo detrás de la chica -->
+    <path d="M111 192c-4-72 34-124 99-129 66-6 112 43 108 112l-8 131c-2 36-19 62-42 68l-22-81-91 74c-31 7-56-15-58-49z" fill="url(#cabello)" stroke-width="4"/>
+    <path d="M132 194c-4-47 15-92 47-112-17 42-7 76 8 99l-15 132c-3 27-16 46-33 51l-9-66z" fill="#a87b82" stroke="none" opacity=".45"/>
+    <path d="M286 91c26 22 37 60 32 101l-8 105c-2 28-13 48-30 58l-13-86 10-103z" fill="#382c43" stroke="none" opacity=".35"/>
+
+    <!-- Rostro y flequillo -->
+    <path d="M135 179c0-54 32-88 76-88s78 34 78 88v43c0 52-34 83-78 83s-76-31-76-83z" fill="url(#piel)" stroke-width="4"/>
+    <path d="M133 177c2-62 35-101 89-99 35 1 61 19 75 54-22-5-40-18-51-36-5 24-23 42-48 51-18 7-39 9-65 30z" fill="url(#cabello)" stroke-width="4"/>
+    <path d="M133 169c13-22 34-34 61-42-9 16-22 31-39 42z" fill="#b1848a" stroke="none" opacity=".75"/>
+    <path d="M270 124c10 17 20 27 35 34l-7 21c-16-9-28-25-34-43z" fill="#896074" stroke="none"/>
+
+    <!-- Ojos grandes con iris, brillo y pestañas -->
+    <path d="M153 199c8-13 26-18 40-9 9 6 13 16 11 28-2 16-13 26-27 24-16-2-26-19-24-43z" fill="#fffdfd" stroke-width="3"/>
+    <ellipse cx="183" cy="214" rx="12" ry="18" fill="url(#iris)" stroke="none"/>
+    <ellipse cx="183" cy="220" rx="7" ry="9" fill="#352a43" stroke="none"/>
+    <ellipse cx="178" cy="207" rx="5" ry="6" fill="#fff" stroke="none"/>
+    <circle cx="190" cy="218" r="2.5" fill="#fff" stroke="none"/>
+    <path d="M153 201l-7-8m13 4-2-9m14 5 2-8" fill="none" stroke-width="3"/>
+
+    <path d="M222 218c-2-12 3-23 13-29 14-8 32-3 40 10l-1 23c-2 18-13 28-27 27-14-1-24-14-25-31z" fill="#fffdfd" stroke-width="3"/>
+    <ellipse cx="249" cy="215" rx="12" ry="18" fill="url(#iris)" stroke="none"/>
+    <ellipse cx="249" cy="221" rx="7" ry="9" fill="#352a43" stroke="none"/>
+    <ellipse cx="244" cy="208" rx="5" ry="6" fill="#fff" stroke="none"/>
+    <circle cx="256" cy="218" r="2.5" fill="#fff" stroke="none"/>
+    <path d="M223 207l-2-9m11 1 3-8m11 4 5-7m11 8 7-5" fill="none" stroke-width="3"/>
+    <path d="M207 238c3 3 7 3 10 0" fill="none" stroke="#dc8594" stroke-width="3"/>
+    <path d="M193 253c8 11 23 14 35 4" fill="none" stroke="#bd627e" stroke-width="3"/>
+    <path d="M148 239c10-8 20-8 29 0m74-1c9-8 19-9 29-2" fill="none" stroke="#ed9eaa" stroke-width="5" opacity=".7"/>
+    <circle cx="143" cy="232" r="2" fill="#f3a5b2" stroke="none"/>
+    <circle cx="285" cy="232" r="2" fill="#f3a5b2" stroke="none"/>
+
+    <!-- Moño rosa -->
+    <path d="M151 115c-20-20-43-24-48-9-5 15 13 34 43 39-12 17-11 38 3 39 15 1 27-17 28-42 20 14 43 15 47 1 4-15-14-31-40-35 15-16 16-37 2-41-15-4-31 15-35 48z" fill="#ed91b8" stroke-width="4"/>
+    <path d="M111 107c10-8 22 1 29 15m30-50c9 12 4 25-2 34m38 0c-6 9-19 10-31 5m-18 44c-8-7-9-18-5-29" fill="none" stroke="#ffc7dc" stroke-width="4"/>
+    <circle cx="178" cy="114" r="10" fill="#d978a5" stroke-width="3"/>
+
+    <!-- Cuello y vestido -->
+    <path d="M185 296l1 20-22 12c-16 10-26 26-31 53h147c-5-27-15-43-31-53l-22-12-1-20" fill="url(#vestido)" stroke-width="4"/>
+    <path d="M184 302c10 9 27 10 42 0l-2 27-18 17-20-17z" fill="#fff5fa" stroke-width="3"/>
+    <path d="M206 336l-12 19 14-5 13 7-7-22" fill="#fff" stroke-width="2"/>
+    <path d="M151 350c15 7 32 9 50 7" fill="none" stroke="#ffd8e7" stroke-width="4" opacity=".8"/>
+  </g>
+
+  <!-- Gatito -->
+  <g filter="url(#sombra)" stroke="#c8b7ce" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M316 328c-8-30-4-61 8-86l28-38 27 27 28 1 28-26 29 39c11 25 14 54 7 83l-12 30c-12 22-34 34-67 34-34 0-57-12-68-35z" fill="url(#orejas)" stroke-width="4"/>
+    <path d="M329 247l9-35 23 29m90 6-1-35-27 29" fill="#fff" stroke-width="4"/>
+    <path d="M343 232l5-12 8 11m83 1 8-12 5 13" fill="#f3bbd1" stroke="none"/>
+    <path d="M348 290c7-9 17-9 24 0m44 0c7-9 17-9 24 0" fill="none" stroke="#716078" stroke-width="4"/>
+    <circle cx="361" cy="291" r="3" fill="#fff" stroke="none"/>
+    <circle cx="405" cy="291" r="3" fill="#fff" stroke="none"/>
+    <path d="M381 300l7 6 7-6m-15 16c6 7 13 7 19 0" fill="none" stroke="#bd8bae" stroke-width="3"/>
+    <circle cx="342" cy="307" r="6" fill="#f1b1c7" stroke="none"/>
+    <circle cx="438" cy="307" r="6" fill="#f1b1c7" stroke="none"/>
+    <path d="M366 306l-28 3m29 4-27 10m76-16 28 3m-29 4 27 10" fill="none" stroke="#c5b3ca" stroke-width="2"/>
+    <path d="M398 244c8-13 23-15 33-5 8-15 25-15 32-2 8 16-4 30-20 33-20 3-42-7-45-26z" fill="#ed91b8" stroke-width="3"/>
+    <path d="M414 242c5-5 12-4 17 1m11-7c-2 7-8 12-15 13" fill="none" stroke="#ffd2e2" stroke-width="3"/>
+    <circle cx="400" cy="250" r="6" fill="#d978a5" stroke-width="2"/>
+    <path d="M352 364c-12 6-19 17-22 29h108c-4-13-12-23-27-29" fill="#d9caed" stroke-width="3"/>
+    <path d="M375 364l-7 14 13-4 11 6-4-17" fill="#fff" stroke-width="2"/>
+  </g>
+
+  <path d="M78 266l5 11 12 1-9 8 3 12-11-7-10 7 3-12-10-8 12-1z" fill="#ed91b8"/>
+  <path d="M462 148l4 10 11 1-9 7 3 11-9-6-9 6 3-11-9-7 11-1z" fill="#b994d4"/>
+  <path d="M302 99c5-11 19-11 24 0 7-11 22-7 22 6 0 13-22 26-22 26s-24-13-24-26c0-2 0-4 0-6z" fill="#ed91b8"/>
+</svg>
